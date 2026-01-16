@@ -1,0 +1,4 @@
+[<__main__.stu object at 0x000001E07CF6E930>]
+1
+1
+[<__main__.stu object at 0x000001E07CF6E930>]
